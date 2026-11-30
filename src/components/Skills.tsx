@@ -5,7 +5,7 @@ import { Section } from "./Section";
 export function Skills() {
   return (
     <Section id="skills" eyebrow="Skills" title="Tools I work with">
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {skillGroups.map((group) => (
           <div key={group.title} data-reveal className="card card-hover p-6">
             <h3 className="font-display text-lg font-semibold">{group.title}</h3>

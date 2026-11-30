@@ -37,7 +37,7 @@ export function Hero() {
 
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
             I build fast, responsive and accessible web applications with{" "}
-            <strong className="font-semibold text-fg">React, Next.js and TypeScript</strong>, backed by a
+            <strong className="font-semibold text-fg">the MERN stack, Next.js and TypeScript</strong>, backed by a
             growing research focus in AI and computer vision.
           </p>
 
@@ -120,8 +120,10 @@ function CodeCard() {
           {"\n"}  role: <span className={str}>&quot;Software Engineer&quot;</span>,
           {"\n"}  stack: [<span className={str}>&quot;React&quot;</span>,{" "}
           <span className={str}>&quot;Next.js&quot;</span>,
-          {"\n"}          <span className={str}>&quot;TypeScript&quot;</span>,{" "}
-          <span className={str}>&quot;Tailwind&quot;</span>],
+          {"\n"}          <span className={str}>&quot;Node.js&quot;</span>,{" "}
+          <span className={str}>&quot;Express&quot;</span>,
+          {"\n"}          <span className={str}>&quot;MongoDB&quot;</span>,{" "}
+          <span className={str}>&quot;TypeScript&quot;</span>],
           {"\n"}  teaching: <span className={str}>&quot;FAST-NUCES&quot;</span>,
           {"\n"}  studying: <span className={str}>&quot;MS Artificial Intelligence&quot;</span>,
           {"\n"}  research: <span className={str}>&quot;Tiny object detection&quot;</span>,

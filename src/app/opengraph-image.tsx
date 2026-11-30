@@ -23,7 +23,7 @@ export default function OgImage() {
         <div style={{ display: "flex", fontSize: 78, fontWeight: 700 }}>{profile.name}</div>
         <div style={{ display: "flex", fontSize: 40, marginTop: 18, color: "#a594ff" }}>{profile.headline}</div>
         <div style={{ display: "flex", fontSize: 30, marginTop: 44, color: "#c4c4da" }}>
-          React · Next.js · TypeScript · Tailwind CSS · Computer Vision
+          MERN Stack · Next.js · TypeScript · Computer Vision
         </div>
       </div>
     ),

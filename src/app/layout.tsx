@@ -6,9 +6,9 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const display = Space_Grotesk({ subsets: ["latin"], variable: "--font-display-face" });
 
-const title = `${profile.name} — React & Next.js Developer`;
+const title = `${profile.name} — MERN Stack, React & Next.js Developer`;
 const description =
-  "Software engineer in Islamabad with 2+ years building responsive web apps with React, Next.js, TypeScript and Tailwind CSS. Lab Instructor and MS (AI) candidate.";
+  "Software engineer and MERN stack developer in Islamabad with 2.5+ years of experience. React, Next.js, Node.js and TypeScript. Lab Instructor and MS (AI) candidate.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     "Arige Anjum",
     "React Developer",
     "Next.js Developer",
+    "MERN Stack Developer",
     "Frontend Developer Islamabad",
     "TypeScript",
     "Tailwind CSS",

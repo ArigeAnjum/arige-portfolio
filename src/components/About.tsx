@@ -6,7 +6,7 @@ const icons = { layers: Layers, database: Database, brain: BrainCircuit, users: 
 
 export function About() {
   return (
-    <Section id="about" eyebrow="About me" title="Frontend engineering, with an AI and research edge">
+    <Section id="about" eyebrow="About me" title="MERN development, with an AI and research edge">
       <div className="grid gap-4 md:grid-cols-6">
         <div data-reveal className="card p-6 sm:p-8 md:col-span-4">
           <p className="text-lg leading-relaxed">{profile.summary}</p>

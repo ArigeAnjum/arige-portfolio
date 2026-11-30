@@ -64,7 +64,7 @@ export function Contact() {
       id="contact"
       eyebrow="Contact"
       title="Let's work together"
-      intro="Hiring for a frontend role, or want to talk about a project or research? Send me a message."
+      intro="Hiring for a MERN or frontend role, or want to talk about a project or research? Send me a message."
     >
       <div className="grid gap-4 lg:grid-cols-[0.8fr_1.2fr]">
         <div data-reveal className="card flex flex-col gap-3 p-6 sm:p-7">

@@ -7,8 +7,8 @@ export const profile = {
   name: "Engr. Arige Anjum",
   shortName: "Arige Anjum",
   initials: "AA",
-  headline: "Software Engineer & Frontend Developer",
-  roles: ["React.js Developer", "Next.js Developer", "Lab Instructor", "MS (AI) Candidate"],
+  headline: "Software Engineer & MERN Stack Developer",
+  roles: ["MERN Stack Developer", "React & Next.js Developer", "Lab Instructor", "MS (AI) Candidate"],
   location: "Islamabad, Pakistan",
   email: "arigeanjum@gmail.com",
   phone: "+92 341 5983887",
@@ -23,7 +23,7 @@ export const profile = {
   openToWork: true,
   resumeFile: "/Arige_Anjum_Resume.pdf",
   summary:
-    "I'm a software engineer with over 2 years of professional experience building responsive, production-grade web interfaces with React.js, Next.js, TypeScript and Tailwind CSS. I'm currently a Lab Instructor at FAST-NUCES Islamabad and an MS (Artificial Intelligence) student researching computer vision and tiny object detection.",
+    "I'm a software engineer and MERN stack developer with 2.5+ years of experience. My professional development work includes building responsive, production-grade web interfaces with React.js, Next.js, TypeScript and Tailwind CSS. I'm currently a Lab Instructor at FAST-NUCES Islamabad and an MS (Artificial Intelligence) student researching computer vision and tiny object detection.",
 };
 
 /** Used for SEO and social sharing. Set NEXT_PUBLIC_SITE_URL to your real domain when deploying. */
@@ -43,7 +43,7 @@ export const navLinks = [
 ];
 
 export const stats = [
-  { value: "2+", label: "Years of professional frontend experience" },
+  { value: "2.5+", label: "Years of professional experience" },
   { value: "6", label: "Featured web application projects" },
   { value: "45", label: "Studies covered in my literature review" },
   { value: "3.5", label: "CGPA, BS Software Engineering" },
@@ -68,7 +68,7 @@ export const strengths = [
   {
     icon: "users",
     title: "Teaching & teamwork",
-    text: "I mentor undergraduates in programming labs and have worked in cross-functional teams using Git and Jira.",
+    text: "I mentor undergraduates in labs, including MERN, Docker and Kubernetes, and have worked in cross-functional teams using Git and Jira.",
   },
 ] as const;
 
@@ -80,10 +80,11 @@ export const experience = [
     current: true,
     points: [
       "Conduct and supervise computer science and software engineering labs for undergraduate students.",
+      "Most recently taught the Software Construction and Development lab, covering MERN stack development, Docker and Kubernetes.",
       "Guide students through practical programming assignments, debugging and project work.",
       "Contribute to outcome-based education (OBE) activities; completed the department's OBE Training Workshop.",
     ],
-    tags: ["Teaching", "Mentoring", "OBE"],
+    tags: ["MERN Stack", "Docker", "Kubernetes", "Teaching", "Mentoring", "OBE"],
   },
   {
     role: "Frontend Web Developer",
@@ -220,6 +221,14 @@ export const skillGroups = [
   {
     title: "UI & Styling",
     skills: ["Tailwind CSS", "shadcn/ui", "Material UI", "Bootstrap", "Responsive Design"],
+  },
+  {
+    title: "Backend & Database",
+    skills: ["Node.js", "Express.js", "MongoDB"],
+  },
+  {
+    title: "DevOps",
+    skills: ["Docker", "Kubernetes"],
   },
   {
     title: "State & Data",

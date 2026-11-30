@@ -38,7 +38,7 @@ export default function Resume() {
         <header>
           <h1 className="font-display text-[22pt] font-bold leading-tight text-neutral-950">{profile.name}</h1>
           <p className="font-semibold text-indigo-800">
-            Software Engineer · Frontend Developer (React / Next.js) · MS (AI) Candidate
+            Software Engineer · MERN Stack Developer (React / Next.js) · MS (AI) Candidate
           </p>
           <p className="mt-1 text-[9.4pt]">
             {contact.join("  |  ")}
@@ -55,9 +55,9 @@ export default function Resume() {
 
         <Block title="Summary">
           <p>
-            Software engineer with a BS in Software Engineering and 2+ years of professional experience
-            building responsive, production-grade web interfaces with React.js, Next.js, TypeScript and
-            Tailwind CSS. Currently a Lab Instructor at FAST-NUCES Islamabad and an MS (AI) student
+            Software engineer and MERN stack developer with a BS in Software Engineering and 2.5+ years of
+            experience, including building responsive, production-grade web interfaces with React.js,
+            Next.js, TypeScript and Tailwind CSS. Currently a Lab Instructor at FAST-NUCES Islamabad and an MS (AI) student
             researching tiny object detection for lightweight UAV detectors.
           </p>
         </Block>
