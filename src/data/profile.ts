@@ -11,9 +11,9 @@ export const profile = {
   roles: ["MERN Stack Developer", "React & Next.js Developer", "Lab Instructor", "MS (AI) Candidate"],
   location: "Islamabad, Pakistan",
   email: "arigeanjum@gmail.com",
-  phone: "+92 341 5983887",
+  phone: "",
   /** Set to false to hide the phone number and WhatsApp button on the public site. */
-  showPhone: true,
+  showPhone: false,
   linkedin: "https://www.linkedin.com/in/engr-arige-anjum-a3197725b",
   /** Add your GitHub profile URL to show GitHub links, e.g. "https://github.com/username" */
   github: "",
