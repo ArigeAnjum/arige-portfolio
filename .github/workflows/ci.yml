@@ -34,3 +34,34 @@ jobs:
 
       - name: Type check
         run: npm run typecheck
+
+  deploy:
+    # Runs only for pushes to main, and only after the build job passes.
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: production
+      url: https://arige-portfolio.vercel.app
+    env:
+      # Project identifiers (not secrets). The token is stored as a GitHub secret.
+      VERCEL_ORG_ID: team_2Tp1jOaVNU5lvTS89613DWk4
+      VERCEL_PROJECT_ID: prj_9ywiTfij3CMNdo4QOnSRWYrHgmLe
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Check that the Vercel token is set
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo "::error::Add a repository secret named VERCEL_TOKEN (see README), then re-run this job."
+            exit 1
+          fi
+
+      - name: Deploy to Vercel production
+        run: npx --yes vercel@68 deploy --prod --yes --token="$VERCEL_TOKEN"

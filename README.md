@@ -31,22 +31,26 @@ and save over that file.
 
 ## Deployment and CI/CD
 
-- **CI (GitHub Actions, `.github/workflows/ci.yml`):** installs, builds and type-checks every push and
-  pull request to `main`. Results appear in the repository's **Actions** tab.
-- **CD (Vercel Git integration):** every push to `main` updates the live site. Other branches get a
-  separate preview link. If a Vercel build fails, the previous version stays live.
-  Vercel deploys independently of GitHub Actions; it does not wait for the CI result.
+Live site: https://arige-portfolio.vercel.app
 
-### One-time setup
+The pipeline is in `.github/workflows/ci.yml`:
 
-1. Create an **empty** repository at https://github.com/new (no README, .gitignore or license).
-2. Connect this folder and push:
-   ```bash
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-   git push -u origin main
-   ```
-3. Sign in at https://vercel.com/new with GitHub, import the repository and click **Deploy**.
-   The default settings are correct.
+1. Every push and pull request to `main` is installed, built and type-checked.
+2. For pushes to `main`, if those checks pass, GitHub Actions deploys to Vercel production.
+   If they fail, nothing is deployed and the current site stays live.
+
+### One-time setup: Vercel token
+
+1. Create a token at https://vercel.com/account/settings/tokens. Scope it to **arigeanjum's projects**
+   and choose an expiry date.
+2. In GitHub, open the repository **Settings → Secrets and variables → Actions → New repository secret**.
+   Name it `VERCEL_TOKEN` and paste the token as the value.
+3. In the **Actions** tab, open the latest run and choose **Re-run failed jobs**.
+
+Never put the token in a file or chat. When it expires, create a new one and update the secret.
+
+If you later connect the repository under Vercel **Settings → Git**, remove the `deploy` job,
+otherwise every push deploys twice.
 
 ### Publishing changes
 
@@ -56,7 +60,8 @@ git commit -m "Describe your change"
 git push
 ```
 
-If you add a custom domain, set `NEXT_PUBLIC_SITE_URL=https://yourdomain.com` in Vercel and redeploy.
+If you add a custom domain, set `NEXT_PUBLIC_SITE_URL=https://yourdomain.com` in Vercel, update the
+`url` in the workflow, and push.
 
 ## Contact form
 
