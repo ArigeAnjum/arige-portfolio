@@ -20,7 +20,8 @@ All text is in `src/data/profile.ts`. The Summary and research bullet points on 
 | Add a photo (replaces the code card) | Put it in `public/`, set `photo: "/photo.jpg"` |
 | Show GitHub links | Set `github` |
 | Add project links | Set `liveUrl` / `repoUrl` on a project |
-| Show phone and WhatsApp | Set `phone` and `showPhone: true` |
+| Show phone and WhatsApp on the home page | Set `phone` and `showPhone: true` |
+| Change the phone number on the resume | `src/app/resume/phone.ts` |
 | Hide the "Open to opportunities" badge | `openToWork: false` |
 
 ## Update the downloadable resume
