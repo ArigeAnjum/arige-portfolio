@@ -121,7 +121,7 @@ export default function Resume() {
           ))}
         </Block>
 
-        <Block title="Certifications">
+        <Block title="Training &amp; Certifications">
           <ul className="list-disc pl-4 marker:text-teal-600">
             {certifications.map((c) => (
               <li key={c}>{c}</li>

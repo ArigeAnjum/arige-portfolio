@@ -268,4 +268,8 @@ export const certifications = [
   "LinkedIn Skill Assessments passed: JavaScript, C++",
   "OBE Training Workshop, FAST Islamabad",
   "Frontend Development Internship completion, CodeAlpha",
+  "WordPress course, DigiSkills (Oct – Dec 2021)",
+  "Fundamentals of Digital Marketing certification (14 Sep 2020)",
+  "Freelancing and Instant Skills course, LWE (16 Sep 2020)",
+  "Workshop on Programming Fundamentals (2018)",
 ];
