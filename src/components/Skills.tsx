@@ -1,5 +1,5 @@
-import { Award, Trophy } from "lucide-react";
-import { certifications, leadership, skillGroups, softSkills } from "@/data/profile";
+import { Award } from "lucide-react";
+import { certifications, skillGroups, softSkills } from "@/data/profile";
 import { Section } from "./Section";
 
 export function Skills() {
@@ -24,9 +24,8 @@ export function Skills() {
         {softSkills.join("  ·  ")}
       </p>
 
-      <div className="mt-14 grid gap-4 lg:grid-cols-2">
+      <div className="mt-14">
         <ListCard title="Certifications & training" icon={<Award className="text-brand" />} items={certifications} />
-        <ListCard title="Leadership & activities" icon={<Trophy className="text-brand" />} items={leadership} />
       </div>
     </Section>
   );

@@ -56,9 +56,9 @@ export default function Resume() {
 
         <Block title="Profile">
           <p>
-            Software engineer and MERN stack developer with a BS in Software Engineering and 2.5+ years of
+            Software engineer and MERN stack developer with a Bachelors in Software Engineering and 2.5+ years of
             experience, including building responsive, production-grade web interfaces with React.js,
-            Next.js, TypeScript and Tailwind CSS. Currently a Lab Instructor at FAST-NUCES Islamabad and
+            Next.js, TypeScript and Tailwind CSS. Currently a Lab Instructor at the National University of Computer and Emerging Sciences, FAST Islamabad, and
             an MS (AI) student researching tiny object detection for lightweight UAV detectors.
           </p>
         </Block>
@@ -123,7 +123,7 @@ export default function Resume() {
 
         <Block title="Certifications">
           <ul className="list-disc pl-4 marker:text-teal-600">
-            {certifications.slice(0, 4).map((c) => (
+            {certifications.map((c) => (
               <li key={c}>{c}</li>
             ))}
           </ul>

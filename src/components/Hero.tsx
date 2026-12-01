@@ -125,7 +125,7 @@ function CodeCard() {
           <span className={str}>&quot;Express&quot;</span>,
           {"\n"}          <span className={str}>&quot;MongoDB&quot;</span>,{" "}
           <span className={str}>&quot;TypeScript&quot;</span>],
-          {"\n"}  teaching: <span className={str}>&quot;FAST-NUCES&quot;</span>,
+          {"\n"}  teaching: <span className={str}>&quot;FAST Islamabad&quot;</span>,
           {"\n"}  studying: <span className={str}>&quot;MS Artificial Intelligence&quot;</span>,
           {"\n"}  research: <span className={str}>&quot;Tiny object detection&quot;</span>,
           {"\n"}

@@ -18,7 +18,7 @@ const jsonLd = {
   url: siteUrl,
   email: `mailto:${profile.email}`,
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
-  worksFor: { "@type": "CollegeOrUniversity", name: "FAST-NUCES" },
+  worksFor: { "@type": "CollegeOrUniversity", name: "National University of Computer and Emerging Sciences" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Mirpur University of Science & Technology" },
   sameAs: [profile.linkedin, profile.github].filter(Boolean),
   knowsAbout: skillGroups.flatMap((g) => g.skills),

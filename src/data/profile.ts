@@ -22,7 +22,7 @@ export const profile = {
   openToWork: true,
   resumeFile: "/Arige_Anjum_Resume.pdf",
   summary:
-    "I'm a software engineer and MERN stack developer with 2.5+ years of experience. My professional development work includes building responsive, production-grade web interfaces with React.js, Next.js, TypeScript and Tailwind CSS. I'm currently a Lab Instructor at FAST-NUCES Islamabad and an MS (Artificial Intelligence) student researching computer vision and tiny object detection.",
+    "I'm a software engineer and MERN stack developer with 2.5+ years of experience. My professional development work includes building responsive, production-grade web interfaces with React.js, Next.js, TypeScript and Tailwind CSS. I'm currently a Lab Instructor at the National University of Computer and Emerging Sciences, FAST Islamabad, and an MS (Artificial Intelligence) student researching computer vision and tiny object detection.",
 };
 
 /** Used for SEO and social sharing. Set NEXT_PUBLIC_SITE_URL to your real domain when deploying. */
@@ -45,7 +45,7 @@ export const stats = [
   { value: "2.5+", label: "Years of professional experience" },
   { value: "6", label: "Featured web application projects" },
   { value: "45", label: "Studies covered in my literature review" },
-  { value: "3.5", label: "CGPA, BS Software Engineering" },
+  { value: "3.5", label: "CGPA, Bachelors in Software Engineering" },
 ];
 
 export const strengths = [
@@ -74,7 +74,7 @@ export const strengths = [
 export const experience = [
   {
     role: "Lab Instructor",
-    company: "FAST-NUCES, Islamabad Campus",
+    company: "National University of Computer and Emerging Sciences, FAST Islamabad",
     period: "Aug 2025 – Present",
     current: true,
     points: [
@@ -200,7 +200,7 @@ export const projects: Project[] = [
 export const research = {
   title: "Degradation-Aware Training for Tiny Object Detection in Lightweight UAV Detectors",
   status: "Submitted",
-  venue: "Symposium on Advanced AI Research, FAST-NUCES Islamabad (1 Dec 2026)",
+  venue: "Symposium on Advanced AI Research, FAST Islamabad (1 Dec 2026)",
   supervisor: "Muhammad Atif Saeed",
   findings: [
     { value: "21", label: "Degradation conditions studied (blur, noise, low light) using YOLOv8n on VisDrone" },
@@ -252,13 +252,13 @@ export const softSkills = ["Communication", "Problem Solving", "Teamwork", "Time
 export const education = [
   {
     degree: "MS, Artificial Intelligence",
-    school: "FAST-NUCES, Islamabad Campus",
+    school: "National University of Computer and Emerging Sciences, FAST Islamabad",
     period: "2026 – Present",
     note: "In progress",
   },
   {
-    degree: "BS, Software Engineering",
-    school: "Mirpur University of Science & Technology (MUST)",
+    degree: "Bachelors in Software Engineering",
+    school: "Mirpur University of Science & Technology, MUST Mirpur AJK",
     period: "2018 – 2022",
     note: "CGPA 3.5",
   },
@@ -266,17 +266,6 @@ export const education = [
 
 export const certifications = [
   "LinkedIn Skill Assessments passed: JavaScript, C++",
-  "OBE Training Workshop, FAST-NUCES Islamabad",
+  "OBE Training Workshop, FAST Islamabad",
   "Frontend Development Internship completion, CodeAlpha",
-  "WordPress course, DigiSkills (Oct – Dec 2021)",
-  "Fundamentals of Digital Marketing (2020)",
-  "Freelancing & Instant Skills course, LWE (2020)",
-];
-
-export const leadership = [
-  "Co-Event Manager, SES departmental society, MUST (2022)",
-  "Award of Excellence for Hosting / Compering (2017)",
-  "MUST Inter-Departmental Presentation Contest (2020)",
-  "AJ&K Intervarsity Cricket Championships (2019, 2021)",
-  "All Azad Kashmir Inter-University Hiking Championship (2021)",
 ];
