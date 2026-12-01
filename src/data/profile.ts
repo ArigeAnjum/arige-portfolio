@@ -5,7 +5,6 @@
 
 export const profile = {
   name: "Engr. Arige Anjum",
-  shortName: "Arige Anjum",
   initials: "AA",
   headline: "Software Engineer & MERN Stack Developer",
   roles: ["MERN Stack Developer", "React & Next.js Developer", "Lab Instructor", "MS (AI) Candidate"],

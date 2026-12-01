@@ -29,7 +29,8 @@ export function Hero() {
           )}
 
           <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight sm:text-6xl">
-            Hi, I&apos;m <span className="whitespace-nowrap">{profile.shortName}.</span>
+            <span className="block">Hi, I&apos;m</span>
+            <span className="block">{profile.name}.</span>
             <span className="mt-2 block min-h-[1.25em] text-3xl sm:text-5xl">
               <RoleRotator roles={profile.roles} />
             </span>
@@ -116,7 +117,7 @@ function CodeCard() {
       <pre className="overflow-x-auto p-5 font-mono text-[0.72rem] leading-7 sm:text-[0.82rem]">
         <code>
           <span className={key}>const</span> developer = {"{"}
-          {"\n"}  name: <span className={str}>&quot;{profile.shortName}&quot;</span>,
+          {"\n"}  name: <span className={str}>&quot;{profile.name}&quot;</span>,
           {"\n"}  role: <span className={str}>&quot;Software Engineer&quot;</span>,
           {"\n"}  stack: [<span className={str}>&quot;React&quot;</span>,{" "}
           <span className={str}>&quot;Next.js&quot;</span>,

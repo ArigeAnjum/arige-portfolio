@@ -13,8 +13,7 @@ import { profile, siteUrl, skillGroups } from "@/data/profile";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: profile.shortName,
-  honorificPrefix: "Engr.",
+  name: profile.name,
   jobTitle: profile.headline,
   url: siteUrl,
   email: `mailto:${profile.email}`,

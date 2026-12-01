@@ -39,7 +39,7 @@ export function Header() {
           <span className="grid size-10 place-items-center rounded-xl bg-gradient-to-br from-brand to-brand-2 text-sm text-on-brand">
             {profile.initials}
           </span>
-          <span>{profile.shortName}</span>
+          <span>{profile.name}</span>
         </a>
 
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
